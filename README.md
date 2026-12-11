@@ -1,4 +1,4 @@
-# 🚆 Railway Reservation System
+#  Railway Reservation System
 
 A web-based Railway Reservation System developed using **Python, Flask, MySQL, HTML, CSS, and JavaScript**. The application allows users to explore trains and routes, view train details, and book tickets through a simple and user-friendly interface.
 
